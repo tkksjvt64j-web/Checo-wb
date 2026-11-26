@@ -1,6 +1,6 @@
 // Checo's workbook - funciona sin internet.
 // Cuando actualices la app, cambia el numero de VERSION.
-const VERSION = 'ft-v1';
+const VERSION = 'ft-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
